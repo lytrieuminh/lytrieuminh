@@ -1,4 +1,4 @@
-<img align="right" alt="Coffee animation" width="210" src="./coffee.gif" />
+<img align="right" alt="Cute coding cat" width="240" src="./cute_cat.svg" />
 
 ### Moi, olen **Minh Ly**! 👋
 
