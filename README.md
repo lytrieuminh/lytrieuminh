@@ -1,39 +1,23 @@
-Moi, olen **Minh Ly**. Olen utelias monissa asioissa ICT-maailmassa.\
-GitHubissa teen harrastuksia. 🤓 \
-Tervetuloa tutustumaan mun hallittuihin tietovarastoihin (engl. repository) ja projekteihin.
+<img align="right" alt="Coffee animation" width="210" src="./coffee.gif" />
 
-Kiitos tutusmisesta!
+### Moi, olen **Minh Ly**! 👋
 
-⚡⚡⚡⚡⚡⚡⚡⚡  ଘ(੭ˊᵕˋ)੭* ੈ✩‧˚ ☆ Ajan myötä asiantuntijuus vahvistuu. ☆
+Olen utelias ICT-opiskelija, ja olen erityisen kiinnostunut data-analytiikasta sekä koneoppimisesta.\
+GitHubissa teen omia projekteja ja harjoituksia. 🤓\
+Tervetuloa tutustumaan omiin repositorioihini ja projekteihini. Kiitos tutustumisesta!
 
-Hi, you can call me **Minh**.\
-I am an ICT student,  who is passionate about many things in ICT world.
-<!--
-**My current interests are:**\
-● Networking with Windows Server 2019 - Network security\
-● Installation, Storage, and Compute with Windows Server 2019\
-● Active Directory and Group Policies\
-● Microsoft Azure assessment (Azure Administration, Data, DevOps and Cloud 
-Infrastructure)\
-● Linux (LPI 1 & LPI 2)
-**My goals for 2023:**\
-● Speak Finnish everyday\
-● Complete Linux course on TestOut\
-● Develop Python skills with 100 Days Of Python
--->
-Thanks for visiting! Cheers!😄
+⚡⚡⚡⚡⚡⚡⚡⚡  ଘ(੭ˊᵕˋ)੭* ੈ✩‧˚ ☆ *Ajan myötä asiantuntijuus vahvistuu.* ☆
 
-<!--
-**lytrieuminh/lytrieuminh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Hi, you can call me **Minh**!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an ICT student specializing in **Data Analytics, Machine Learning, and Business Intelligence**.\
+Here, you will find my hands-on projects, data explorations, and continuous learning journey in Python, SQL, and AI.
+
+**🛠️ Tools & Technologies:**
+* **Languages & Querying:** Python, SQL
+* **Data & ML:** Pandas, Scikit-learn, TensorFlow, Jupyter Notebook / Google Colab
+* **BI & Visualization:** Power BI, Matplotlib, Seaborn
+
+Thanks for visiting! Cheers! 😄
