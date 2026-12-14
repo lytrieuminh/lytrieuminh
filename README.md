@@ -6,7 +6,7 @@ Olen utelias ICT-opiskelija, ja olen erityisen kiinnostunut data-analytiikasta s
 GitHubissa teen omia projekteja ja harjoituksia. 🤓\
 Tervetuloa tutustumaan omiin repositorioihini ja projekteihini. Kiitos tutustumisesta!
 
- ˚☆ ଘ(੭ˊᵕˋ)੭* ੈ✩‧˚ ☆ *Ajan myötä asiantuntijuus vahvistuu.* ☆
+ ☆˚ ੈ‧☆ ଘ(੭ˊᵕˋ)੭* ੈ✩‧˚ ☆ *Ajan myötä asiantuntijuus vahvistuu.* ☆
 
 ---
 
